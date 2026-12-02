@@ -1,6 +1,6 @@
-# GatedDeltaNet HLS Accelerator
+# GatedDeltaNet FPGA Accelerator
 
-This repository contains a decode-only Vitis HLS accelerator for
+This repository contains a decode-only FPGA accelerator design in Vitis HLS for
 GatedDeltaNet-1.3B on the Xilinx Alveo U55C (`xcu55c-fsvh2892-2L-e`). The
 C++ implementation under `c_impl/` is the hardware target; `lit_gpt/` and
 the evaluation scripts provide the PyTorch/Triton golden reference.
